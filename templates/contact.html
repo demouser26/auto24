@@ -1,0 +1,111 @@
+{% extends "./base.html" %}
+
+{% block body %}
+    <!-- Header qismi -->
+    <section class="pt-32 pb-12 lg:pt-40 lg:pb-16 bg-slate-50 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+            <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-50"></div>
+            <div class="absolute top-48 -left-24 w-72 h-72 bg-indigo-100 rounded-full mix-blend-multiply filter blur-3xl opacity-50"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl tracking-tight font-extrabold text-slate-900 sm:text-5xl mb-4">Biz bilan bog'laning</h1>
+            <p class="max-w-2xl mx-auto text-lg text-slate-600 leading-relaxed">
+                Savollaringiz bormi yoki hamkorlik qilmoqchimisiz? Bizning jamoamiz sizga yordam berishga doim tayyor.
+            </p>
+        </div>
+    </section>
+
+    <!-- Aloqa formasi va Ma'lumotlar -->
+    <section class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                
+                <!-- Aloqa ma'lumotlari kartalari -->
+                <div class="space-y-6">
+                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100">
+                        <div class="w-12 h-12 bg-blue-100 rounded-2xl flex items-center justify-center text-primary mb-6">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Telefon raqamimiz</h3>
+                        <p class="text-slate-600 mb-1">Mijozlar qo'llab-quvvatlash:</p>
+                        <a href="tel:+998712000024" class="text-lg font-bold text-primary hover:underline">+998 71 200 00 24</a>
+                    </div>
+
+                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100">
+                        <div class="w-12 h-12 bg-green-100 rounded-2xl flex items-center justify-center text-green-600 mb-6">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Elektron pochta</h3>
+                        <p class="text-slate-600 mb-1">Umumiy so'rovlar uchun:</p>
+                        <a href="mailto:info@auto24.uz" class="text-lg font-bold text-primary hover:underline">info@auto24.uz</a>
+                    </div>
+
+                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100">
+                        <div class="w-12 h-12 bg-indigo-100 rounded-2xl flex items-center justify-center text-indigo-600 mb-6">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Manzilimiz</h3>
+                        <p class="text-slate-600">Toshkent sh., Amir Temur shoh ko'chasi, 108-uy (IT Park binosi)</p>
+                    </div>
+                </div>
+
+                <!-- Xabar yuborish formasi -->
+                <div class="lg:col-span-2">
+                    <div class="bg-white p-8 lg:p-12 rounded-[2rem] border border-slate-200 shadow-xl shadow-slate-200/50">
+                        <h3 class="text-2xl font-bold text-slate-900 mb-8">Bizga xabar qoldiring</h3>
+                        <form action="#" class="space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-2">To'liq ismingiz</label>
+                                    <input type="text" placeholder="Ismingizni kiriting" class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-2">Telefon raqamingiz</label>
+                                    <input type="tel" placeholder="+998" class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-2">Mavzu</label>
+                                <select class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition">
+                                    <option>Mashina sotib olish</option>
+                                    <option>Mashina sotish</option>
+                                    <option>Hamkorlik</option>
+                                    <option>Texnik yordam</option>
+                                    <option>Boshqa</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-2">Xabaringiz matni</label>
+                                <textarea rows="5" placeholder="Sizga qanday yordam bera olamiz?" class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-primary text-white py-4 rounded-xl font-bold text-lg hover:bg-blue-700 hover:shadow-lg hover:shadow-primary/30 transition-all flex items-center justify-center gap-3">
+                                <span>Xabarni yuborish</span>
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Xarita bo'limi -->
+    <section class="py-12 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="h-[450px] w-full bg-slate-200 rounded-[2.5rem] overflow-hidden border border-slate-200 relative group">
+                <!-- Bu joyga Google Maps iframe qo'shiladi. Hozircha placeholder rasm/dizayn -->
+                <div class="absolute inset-0 flex items-center justify-center bg-slate-100">
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center text-primary mx-auto mb-4">
+                            <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                        </div>
+                        <p class="text-slate-500 font-medium">Bu yerda xarita ko'rinadi (Google Maps)</p>
+                    </div>
+                </div>
+                <iframe class="absolute inset-0 w-full h-full grayscale hover:grayscale-0 transition-all duration-700" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2996.115814594611!2d69.28116567657512!3d41.3281014996451!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b4700000001%3A0xc49079a29587373!2sAmir%20Temur%20Avenue%2C%20Tashkent!5e0!3m2!1sen!2suz!4v1700000000000!5m2!1sen!2suz" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+            </div>
+        </div>
+    </section>
+{% endblock %}

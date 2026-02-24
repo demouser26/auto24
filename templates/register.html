@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ro'yxatdan o'tish - Auto24</title>
+
+    <!-- Plus Jakarta Sans shriftini ulash -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN va sozlamalar -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#1e40af',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-primary selection:text-white">
+
+    <div class="min-h-screen flex items-center justify-center p-4 md:p-8">
+        <!-- Orqa fon bezaklari -->
+        <div class="fixed inset-0 overflow-hidden -z-10">
+            <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-50"></div>
+            <div class="absolute bottom-0 -left-24 w-72 h-72 bg-indigo-100 rounded-full mix-blend-multiply filter blur-3xl opacity-50"></div>
+        </div>
+
+        <div class="max-w-5xl w-full bg-white rounded-[2.5rem] shadow-2xl shadow-slate-200/60 overflow-hidden flex flex-col md:flex-row">
+            
+            <!-- Chap tomondagi vizual qism -->
+            <div class="hidden md:flex md:w-1/2 bg-primary relative p-12 flex-col justify-between text-white">
+                <div class="relative z-10">
+                    <a href="index.html" class="flex items-center gap-2 mb-12">
+                        <div class="w-10 h-10 bg-white rounded-xl flex items-center justify-center text-primary font-bold text-xl">A</div>
+                        <span class="font-extrabold text-2xl tracking-tight">Auto<span class="text-blue-200">24</span></span>
+                    </a>
+                    <h2 class="text-4xl font-extrabold leading-tight mb-6">Sayohatimizga qo'shiling</h2>
+                    <p class="text-blue-100 text-lg leading-relaxed">
+                        Minglab foydalanuvchilar orasidan joy oling va avtomobil bozorining eng qulay imkoniyatlaridan foydalaning.
+                    </p>
+                </div>
+
+                <div class="relative z-10">
+                    <div class="flex flex-col gap-4">
+                        <div class="flex items-center gap-4 bg-white/10 p-4 rounded-2xl backdrop-blur-sm">
+                            <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <span class="font-medium">Shaxsiy kabinet va e'lonlar</span>
+                        </div>
+                        <div class="flex items-center gap-4 bg-white/10 p-4 rounded-2xl backdrop-blur-sm">
+                            <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <span class="font-medium">Filtrlar va saqlangan qidiruvlar</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Orqa fon rasmi (dekorativ) -->
+                <div class="absolute inset-0 opacity-20">
+                    <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="">
+                </div>
+            </div>
+
+            <!-- O'ng tomondagi forma qismi -->
+            <div class="w-full md:w-1/2 p-8 lg:p-16">
+                <div class="md:hidden flex justify-center mb-8">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-lg">A</div>
+                        <span class="font-extrabold text-xl text-slate-900">Auto<span class="text-primary">24</span></span>
+                    </div>
+                </div>
+
+                <h3 class="text-3xl font-extrabold text-slate-900 mb-2">Hisob yaratish</h3>
+                <p class="text-slate-500 mb-8">Ma'lumotlaringizni kiriting va boshlang</p>
+
+                <form action="#" class="space-y-5">
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">To'liq ism-sharifingiz</label>
+                        <input type="text" placeholder="Ismingiz" class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">Telefon raqamingiz</label>
+                        <div class="relative">
+                            <span class="absolute left-5 top-1/2 -translate-y-1/2 text-slate-500 font-medium">+998</span>
+                            <input type="tel" placeholder="90 123 45 67" class="w-full pl-16 pr-5 py-4 bg-slate-50 border border-slate-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">Parol yarating</label>
+                        <input type="password" placeholder="••••••••" class="w-full px-5 py-4 bg-slate-50 border border-slate-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition">
+                    </div>
+
+                    <div class="flex items-start gap-3 py-2">
+                        <input type="checkbox" id="terms" class="mt-1 w-5 h-5 rounded border-slate-300 text-primary focus:ring-primary transition cursor-pointer">
+                        <label for="terms" class="text-sm text-slate-600 leading-tight cursor-pointer">
+                            Men <a href="#" class="text-primary hover:underline font-medium">Foydalanish shartlari</a> va <a href="#" class="text-primary hover:underline font-medium">Maxfiylik siyosati</a>ga roziman
+                        </label>
+                    </div>
+
+                    <button type="submit" class="w-full bg-primary text-white py-4 rounded-2xl font-bold text-lg hover:bg-blue-700 hover:shadow-xl hover:shadow-primary/30 transition-all">
+                        Ro'yxatdan o'tish
+                    </button>
+                </form>
+
+                <div class="mt-8 pt-8 border-t border-slate-100">
+                    <p class="text-center text-slate-600">
+                        Hisobingiz bormi? <a href="/login" class="text-primary font-bold hover:underline">Tizimga kirish</a>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
